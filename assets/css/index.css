@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.body{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;/
+}
+
+.container{
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 300px;
+    width: 400px;
+    padding: 30px;
+    margin: 150px;
+    margin-right: 50px;
+    box-shadow: 0px 5px 10px rgb(5, 5, 5, 0.2);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    /* transition: transform 0.5 ease-in-out; */
+
+}
+.container1{
+    background-color: pink;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 300px;
+    width: 400px;
+    padding: 30px;
+    margin: 150px;
+    margin-right: 50px;
+    box-shadow: 0px 5px 10px rgb(5, 5, 5, 0.2);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;   
+}
+.container:hover{
+    transform: translate(100px);
+}
+.container1:hover{
+    transform: translate(100px);
+}
+/* .slider-container{
+    position: relative;
+    width: 80%;
+    margin: 40% auto;
+    overflow: hidden;
+} */
+
+.big{
+    display: flex;
+}
+ul{
+ gap: 40px;
+    display: flex;
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+}
+.lien{
+    height: 10vh;
+    width: 100%;
+    background-color: palevioletred;
+    text-decoration: none;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: black;
+    font-size: 30px;
+   
+}
+a:hover{
+    text-decoration: underline;
+    font-size: 1.2em;
+    color: black;
+}
+.menu{
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background-color: blue;
+    padding: 20px;
+    display: none;
+}
+#menu-toggle:checked~ .menu{
+    display: block;
+    
+}
